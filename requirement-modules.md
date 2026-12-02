@@ -5,10 +5,21 @@
 - It is not allowed to alter module-files in any way. Updating the requirements-modules according to the references is the only thing an agent is allowed to change in the spec-folder.
 
 ## Usage
-The following is an example spec, how requirement-modules should be included into a project-specification:
+- The following is an example spec, how requirement-modules should be included into a project-specification.
+- All the modules are listed so one can easily delete the ones that are not needed. Don't use these modules. They are just an example.
 
 ```
-Use these requirement modules:
-- github.com/timble-one/coding-rules/requirement-modules.md v0
-- github.com/timble-one/coding-rules/autodeployment.md v3
+**Important:** before doing anything else, load these requirement-modules and read them. They are equaly important than the rest of this spec:
+- github.com/timble-one/coding-rules/requirement-modules.md v2
+- github.com/timble-one/coding-rules/autodeployment.md v4
+- github.com/timble-one/coding-rules/codestyle.md v1
+- github.com/timble-one/coding-rules/docker.md v5
+- github.com/timble-one/coding-rules/git.md v0
+- github.com/timble-one/coding-rules/look-and-feel.md v2
+- github.com/timble-one/coding-rules/security.md v6
+- github.com/timble-one/coding-rules/traefik.md v2
+- github.com/timble-one/coding-rules/typescript.md v2
+- github.com/timble-one/coding-rules/dev/data-transfer.md v0
+- github.com/timble-one/coding-rules/dev/dev-container.md v0
+- github.com/timble-one/coding-rules/dev/dev-server.md v2
 ```
