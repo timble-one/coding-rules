@@ -22,4 +22,5 @@
 - github.com/timble-one/coding-rules/dev/data-transfer.md v0
 - github.com/timble-one/coding-rules/dev/dev-container.md v0
 - github.com/timble-one/coding-rules/dev/dev-server.md v2
+- github.com/timble-one/coding-rules/dev/submodule-decoupling.md v0
 ```
