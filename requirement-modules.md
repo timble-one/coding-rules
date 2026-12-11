@@ -19,6 +19,7 @@
 - github.com/timble-one/coding-rules/security.md v6
 - github.com/timble-one/coding-rules/traefik.md v2
 - github.com/timble-one/coding-rules/typescript.md v2
+- github.com/timble-one/coding-rules/oidc.md v0
 - github.com/timble-one/coding-rules/dev/data-transfer.md v0
 - github.com/timble-one/coding-rules/dev/dev-container.md v0
 - github.com/timble-one/coding-rules/dev/dev-server.md v3

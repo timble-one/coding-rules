@@ -1,0 +1,3 @@
+- Require sign-in
+- Development uses a local user and roles configurable via `.env`.
+- Production uses OpenID Connect (OIDC) for authentication and authorization with automatic token renewal. Verify login end to end in WebKit, including cross-origin redirects to a test identity provider and back.
