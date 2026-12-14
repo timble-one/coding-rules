@@ -1,4 +1,4 @@
-# Requirement Modules v1
+# Requirement Modules v2
 
 - Requirements imported from external modules must be copied into the `spec/modules/` directory and treated as normative project requirements.
 - When an imported module's source declares a version other than version zero, that version must be recorded in the local module file so the exact source specification remains traceable.
